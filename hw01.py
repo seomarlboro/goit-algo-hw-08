@@ -66,3 +66,4 @@ result1 = minimize_cable_cost_verbose(cables1)
 print("\n\nПРИКЛАД 2: Більший набір кабелів")
 cables2 = [1, 2, 3, 4, 5, 6, 7]
 result2 = minimize_cable_cost_verbose(cables2)
+
